@@ -1,4 +1,3 @@
-# Eight Clustering Algorithm Families — Student Engagement Case Study
 
 **Student:** Ezedin Mohammed  
 **Student ID:** 0772/16  
