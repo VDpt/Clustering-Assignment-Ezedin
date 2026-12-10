@@ -5,13 +5,11 @@
 **Department:** Software Engineering  
 **University:** Wollo University
 
-> **Scope note.** The lecturer's Slide 17 (printed page 15 in the supplied deck) introduces centroid-based (K-Means, K-Medoids), hierarchical (Agglomerative, Divisive), density-based (DBSCAN, HDBSCAN), model/distribution-based (Gaussian Mixture Models) and graph-based (Spectral Clustering) families. This repository turns those named examples into eight runnable demonstrations. The lecture introduces families and examples; the eight-script organization is an implementation scope, not a claim that the slide itself prescribes eight separate assignments.
-
 ## 1. Assignment purpose and scenario
 
 Clustering is an unsupervised learning task: observations are grouped by similarity without a supplied target label. This project compares eight methods using one consistent educational scenario. A university learning-support team wants to explore patterns in student engagement using attendance rate, assignment submission rate, weekly learning-management-system (LMS) sessions and assessment average. The purpose is to understand how different algorithms define groups, not to grade or label individual students.
 
-**Dataset notice:** `data/students.csv` contains 190 simulated records generated specifically for this exercise with a fixed random seed. It is synthetic practice data, not actual Wollo University student data and not evidence about real students. Student identifiers are artificial.
+
 
 ## 2. Concepts and mathematical foundations
 
@@ -107,7 +105,7 @@ Limitations: the data are synthetic; the selected features are only a small view
 
 ## 7. Conclusion
 
-Slide 17 explains that clustering methods define groups in different ways. This project demonstrates the slide's examples across centroid, hierarchical, density, model and graph-based families. Comparing all eight methods on the same prepared dataset shows why algorithm choice should follow the expected data structure and analytical question. No method is universally best; cluster quality and usefulness must be assessed in context.
+This project demonstrates examples across centroid, hierarchical, density, model and graph-based families. Comparing all eight methods on the same prepared dataset shows why algorithm choice should follow the expected data structure and analytical question. No method is universally best; cluster quality and usefulness must be assessed in context.
 
 ## 8. References
 
