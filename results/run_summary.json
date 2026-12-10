@@ -1,0 +1,12 @@
+{
+  "dataset": "synthetic student engagement practice data",
+  "n_observations": 190,
+  "features": [
+    "attendance_rate",
+    "assignment_submission_rate",
+    "lms_sessions_per_week",
+    "assessment_average"
+  ],
+  "random_state": 42,
+  "algorithms": 8
+}
